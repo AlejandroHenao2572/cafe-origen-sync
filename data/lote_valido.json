@@ -1,0 +1,50 @@
+{
+  "store_id": "T04",
+  "batch_id": "T04-2026-03-20-01",
+  "operations": [
+    {
+      "op_id": "55aadfe9-727c-5608-bead-b7eaeb211edc",
+      "seq": 1,
+      "ts_local": "2026-03-20T08:05:00",
+      "channel": "POS",
+      "amount": 14000,
+      "policy_applied": "POL-01",
+      "policy_hash": "297afb9e4a1f",
+      "connectivity": "online",
+      "customer_verified": true
+    },
+    {
+      "op_id": "ff413229-d8f5-5f66-94a9-995e086bf15f",
+      "seq": 2,
+      "ts_local": "2026-03-20T09:40:00",
+      "channel": "POS",
+      "amount": 14000,
+      "policy_applied": "POL-01",
+      "policy_hash": "297afb9e4a1f",
+      "connectivity": "offline",
+      "customer_verified": false
+    },
+    {
+      "op_id": "638bf945-0ec8-5c9f-b08c-9abe9c1e2173",
+      "seq": 3,
+      "ts_local": "2026-03-20T10:15:00",
+      "channel": "POS",
+      "amount": 8500,
+      "policy_applied": null,
+      "policy_hash": null,
+      "connectivity": "offline",
+      "customer_verified": false
+    },
+    {
+      "op_id": "10ebd7a6-1732-5a53-9559-f141198ce424",
+      "seq": 4,
+      "ts_local": "2026-03-20T12:30:00",
+      "channel": "POS",
+      "amount": 14000,
+      "policy_applied": "POL-02",
+      "policy_hash": "0cc6a60e8adb",
+      "connectivity": "online",
+      "customer_verified": true
+    }
+  ]
+}

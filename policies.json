@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "autor": "David Alejandro Patacón Henao · Variación B (Operación)",
+    "fuente": "Expediente E07 y hoja 'Reglas' de Datos_Cafe_Origen.xlsx",
+    "supuesto_precedencia": "E07 no permite deducir qué versión prevalece. El sistema NO la decide: ambas se consideran vigentes desde su publicación hasta que el Comité de Políticas (Comercial + Operaciones, E09) apruebe la precedencia.",
+    "supuesto_vencimiento_pol02": "POL-02 es la versión 2 de CAFÉ2; se asume que hereda el vencimiento del 31 de marzo de POL-01 (no consta otro)."
+  },
+  "policies": [
+    {
+      "id": "POL-01",
+      "promocion": "CAFE2",
+      "version": 1,
+      "vigente_desde": "2026-03-01",
+      "vigente_hasta": "2026-03-31",
+      "alcance": "2 bebidas calientes; 20% de descuento en la segunda bebida",
+      "requiere_cliente_activo": false,
+      "fuente": "E07 POL-01 v1"
+    },
+    {
+      "id": "POL-02",
+      "promocion": "CAFE2",
+      "version": 2,
+      "vigente_desde": "2026-03-15",
+      "vigente_hasta": "2026-03-31",
+      "alcance": "Solo clientes activos del programa; agrega té a las bebidas elegibles",
+      "requiere_cliente_activo": true,
+      "fuente": "E07 POL-02 v2"
+    }
+  ],
+  "clausula_offline": {
+    "id": "CO-01",
+    "version": 1,
+    "estado": "propuesta, pendiente de aprobación de Comercial y Operaciones (E09)",
+    "regla": "Sin conexión, si la política requiere cliente activo y no se pudo verificar, la caja aplica POL-01 y deja el beneficio de POL-02 pendiente de verificación posterior. Aplicar POL-02 sin verificación es conflicto y pasa a revisión humana.",
+    "fuente": "E06 (testimonio del agente) y E09 (sin autorización de decisiones automáticas)"
+  }
+}

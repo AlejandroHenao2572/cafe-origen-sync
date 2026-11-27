@@ -1,0 +1,15 @@
+{
+  "batch_id": "SIN-TIENDA",
+  "operations": [
+    {
+      "op_id": "no-es-uuid",
+      "seq": 0,
+      "ts_local": "ayer",
+      "channel": "POS",
+      "amount": -5,
+      "policy_applied": "POL-99",
+      "connectivity": "a veces",
+      "customer_verified": "quizá"
+    }
+  ]
+}
